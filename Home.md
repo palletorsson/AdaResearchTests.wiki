@@ -1,3 +1,3 @@
 Welcome to the AdaResearch wiki!
 
-Random Walk
+[RandomWalk](https://github.com/palletorsson/AdaResearch/wiki/RandomWalk)
