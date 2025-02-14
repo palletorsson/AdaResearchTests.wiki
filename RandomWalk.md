@@ -50,4 +50,4 @@ static func perform_random_walk(img: Image, current_position: Vector2, width: in
 
     return current_position
 
-https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png
+![](https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png)
