@@ -49,37 +49,3 @@ static func perform_random_walk(img: Image, current_position: Vector2, width: in
                 img.set_pixel(px, py, Color.WHITE if (x + y) % 2 == 0 else Color.PINK)
 
     return current_position
-
-
-## **Random Walk in the Ada Research Game**
-In the **Ada Research** game, the random walk is used to:
-- Generate **dynamic movement** for objects.
-- Simulate **procedural textures and noise patterns**.
-- Create **self-organizing behaviors** in environments.
-
-### **🔹 Godot Implementation**
-This is the core function for the **random walk algorithm** in the game:
-```gdscript
-extends Object
-
-class_name RandomWalkHelper
-
-static func perform_random_walk(img: Image, current_position: Vector2, width: int, height: int, area_size: int):
-    var direction = Vector2(randi_range(-1, 1), randi_range(-1, 1))
-    if direction.length_squared() == 0:
-        return current_position  
-
-    current_position += direction * area_size
-    current_position.x = int(current_position.x / area_size) * area_size
-    current_position.y = int(current_position.y / area_size) * area_size
-    current_position.x = clamp(current_position.x, 0, width - area_size)
-    current_position.y = clamp(current_position.y, 0, height - area_size)
-
-    for x in range(area_size):
-        for y in range(area_size):
-            var px = int(current_position.x + x)
-            var py = int(current_position.y + y)
-            if px < width and py < height:
-                img.set_pixel(px, py, Color.WHITE if (x + y) % 2 == 0 else Color.PINK)
-
-    return current_position
