@@ -1,4 +1,4 @@
-![google image](https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png)# Random Walk
+# Random Walk
 
 ## Overview
 A **random walk** is a mathematical concept that describes a path consisting of a succession of random steps. It is widely used in various fields, including physics, biology, economics, and computer science. In **Ada Research**, the random walk is implemented as an **algorithmic exploration** of emergent patterns in movement and simulation.
@@ -50,4 +50,3 @@ static func perform_random_walk(img: Image, current_position: Vector2, width: in
 
     return current_position
 
-![](https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png)
