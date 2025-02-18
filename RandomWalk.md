@@ -185,6 +185,101 @@ reset_timer = TimerHelper.create_timer(self, 30.0, Callable(self, "_reset_walk")
 
 ---
 
+### **Description of the Random Walk Setup in the 3D Environment**
+
+The **Random Walk System** in your VR environment consists of several components that work together to generate, visualize, and interact with procedural random walk patterns. Below is a structured explanation of how the different **files** relate and how they function in the **3D space**.
+
+---
+
+## **1. Overview of the 3D Setup**
+Each **random walk instance** is represented as a **"GrabPaper"** object in the 3D world, displaying a unique texture generated based on different random walk algorithms. These are arranged in a collection of random walk patterns, allowing the user to visually compare different types of random movement.
+
+#### **Key Objects in 3D**
+- **RandomWalkGrabPaper**
+  - Parent object for each random walk instance.
+  - Contains child nodes for rendering and interaction.
+  
+- **GrabPaper**
+  - The actual **interactive object** (can be grabbed).
+  - Houses the **RandomWalkPlanMesh** where the random walk visualization is applied.
+
+- **RandomWalkPlanMesh**
+  - The **3D surface** where the random walk texture is dynamically drawn.
+  - Uses a **unique material per instance** to prevent shared texture issues.
+
+- **id_info_Label3D**
+  - Displays **metadata** about the random walk (ID, type, etc.).
+
+---
+
+## **2. Scene & Script Relationships**
+The **random walk system** is built using **Godot scenes** and **GDScript helpers** that manage textures, materials, and procedural generation. 
+
+### **Hierarchy of Scene Files**
+📂 **Randomness**
+   - 📂 **RandomWalk**
+     - 📂 **Scenes**
+       - 🗂 **random_walk.tscn** → Base scene for an individual random walk.
+       - 🗂 **random_walk_collection.tscn** → Contains multiple random walk objects.
+       - 🗂 **random_walk_grab_paper.tscn** → Specialized version for interactive papers.
+     - 📂 **Scripts**
+       - 📜 **random_walk.gd** → Core algorithm for generating walk patterns.
+       - 📜 **random_walk_manager.gd** → Controls collection behavior.
+
+📂 **Objects**
+   - 📂 **DigitalPaper**
+     - 🗂 **grab_paper.tscn** → Represents an **interactive document**.
+     - 🗂 **TextUIControl.tscn** → Controls UI-related rendering (labels).
+     - 🗂 **wikiCodeDisplay.tscn** → Displays documentation in 3D.
+
+---
+
+## **3. How the Scripts Work Together**
+### **1️⃣ Random Walk Generation (`random_walk.gd`)**
+- Implements **multiple types** of random walk algorithms (e.g., **simple**, **diagonal**, **Brownian**, **fractal**).
+- Generates a **procedural texture** that is **drawn** onto the `RandomWalkPlanMesh`.
+- Uses a **timer system** to update the walk in real-time.
+
+### **2️⃣ Managing Walk Instances (`random_walk_manager.gd`)**
+- Handles the **reset** of the random walk after **30 seconds**.
+- Manages multiple walk objects in the **RandomWalkCollection**.
+- Ensures each walk **uses unique materials** so they do not overwrite each other.
+
+### **3️⃣ Mesh & Material Handling (`MaterialHelper.gd`)**
+- Creates **unique materials** for each `RandomWalkPlanMesh` to ensure textures are properly displayed.
+- Applies dynamically generated **image textures** to the mesh.
+
+### **4️⃣ Timer System (`TimerHelper.gd`)**
+- Controls **timed events**, such as resetting a walk after **30 seconds**.
+
+---
+
+## **4. Observations & Issues**
+- 🟢 **Correct in Desktop Mode, Incorrect in VR**
+  - The system is **rendering correctly in desktop preview** but **not in VR mode**.
+  - This suggests a **shader/material issue** or a **VR rendering limitation**.
+
+- 🟢 **Textures Overwriting Each Other**
+  - Likely due to **shared material instances**.  
+  - **Solution**: `MaterialHelper.assign_unique_material(mesh, texture)`
+
+- 🟢 **HTTP Wiki Fetching Issues**
+  - `_response_code 0` suggests **networking issues in exported VR mode**.  
+  - **Fix**: Add a **fallback text** when HTTP fails.
+
+---
+
+## **5. Next Steps**
+✅ **Ensure Unique Materials Per Walk**
+✅ **Verify VR Compatibility for UI & Texture Display**
+✅ **Debug HTTP Wiki Fetching for Standalone VR Mode**
+
+---
+
+### **Final Thoughts**
+This **random walk system** successfully integrates **procedural randomness**, **interactive 3D objects**, and **real-time texture generation** into **VR space**. By refining the material system and verifying VR-specific settings, the project will achieve a **fully dynamic and interactive** procedural walk visualization in **Ada Research VR**. 🚀
+
 ## 📜 Conclusion
 The **random walk system** in Ada Research is a **powerful procedural generation tool**. Whether used for **visual art, simulations, or VR interactions**, it provides **unpredictable yet structured movement patterns**.
+
 
