@@ -1,7 +1,3 @@
-Here’s the documentation formatted in **GitHub Wiki Markdown**:
-
----
-
 # 📜 Random Walks in Ada Research
 
 ## Introduction
