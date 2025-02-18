@@ -1,7 +1,5 @@
 <html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Below is an example of how you could document your <strong>RandomDecayObjects</strong> script in Markdown, suitable for a GitHub Wiki or README. Feel free to modify headings and formatting to match your project’s style.</p>
-<hr>
+
 <h1>RandomDecayObjects.gd</h1>
 <p><strong>Script Purpose</strong><br>
 This script instantiates a 2D grid of objects (e.g., small pyramids) on a “grab_paper” node. While the paper is grabbed, each frame applies a “decay” effect to one randomly selected object, adding a small random rotation and position offset.</p>
