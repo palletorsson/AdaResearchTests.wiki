@@ -1,7 +1,3 @@
-Here’s a **GitHub Wiki-style documentation** for all the **helper modules** in Ada Research. This can be copied directly into **GitHub Wiki pages** or used as `.md` files.
-
----
-
 # 📜 **Helper Modules in Ada Research**
 **🛠 Utility scripts for procedural generation, materials, timers, and debugging**
 
