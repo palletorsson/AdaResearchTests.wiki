@@ -209,7 +209,3 @@ static func create_2d_array(width: int, height: int, default_value: Variant) -> 
         result.append(row)
     return result
 ```
-
----
-
-This documentation is **GitHub Wiki ready**! 🚀 Do you need it as **separate `.md` files** for each helper?
