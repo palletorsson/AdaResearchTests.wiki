@@ -10,13 +10,13 @@ Ada Research includes several **helper modules** to simplify procedural generati
 ---
 
 ## 🏗 **Table of Contents**
-1. [[ImageHelper](https://chatgpt.com/c/67add44e-4f10-8009-b76e-dc19657b9420#imagehelper)](#imagehelper)
-2. [[MaterialHelper](https://chatgpt.com/c/67add44e-4f10-8009-b76e-dc19657b9420#materialhelper)](#materialhelper)
-3. [[TimerHelper](https://chatgpt.com/c/67add44e-4f10-8009-b76e-dc19657b9420#timerhelper)](#timerhelper)
-4. [[MeshHelper](https://chatgpt.com/c/67add44e-4f10-8009-b76e-dc19657b9420#meshhelper)](#meshhelper)
-5. [[GridHelper](https://chatgpt.com/c/67add44e-4f10-8009-b76e-dc19657b9420#gridhelper)](#gridhelper)
-6. [[DebugHelper](https://chatgpt.com/c/67add44e-4f10-8009-b76e-dc19657b9420#debughelper)](#debughelper)
-7. [[Array2DHelper](https://chatgpt.com/c/67add44e-4f10-8009-b76e-dc19657b9420#array2dhelper)](#array2dhelper)
+1. ImageHelper
+2. MaterialHelper
+3. TimerHelper
+4. MeshHelper
+5. GridHelper
+6. DebugHelper
+7. Array2DHelper
 
 ---
 
