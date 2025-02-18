@@ -1,6 +1,3 @@
-Certainly! Below is a documentation for the provided code, suitable for a wiki page:
-
----
 
 # Node3D Extension: Random Number Color Grid
 
