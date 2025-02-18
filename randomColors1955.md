@@ -120,7 +120,7 @@ func _create_label_grid():
 			current_y_offset += number_spacing_y * 1.2  # Larger spacing after every 5 rows
 
 
-# ... (rest of the script)
+
 ```
 
 This script is useful for creating visually appealing grids with random colors and numbers, which can be used in games, simulations, or other interactive applications.
