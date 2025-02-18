@@ -185,14 +185,6 @@ reset_timer = TimerHelper.create_timer(self, 30.0, Callable(self, "_reset_walk")
 
 ---
 
-## 📌 Future Improvements
-- **More procedural algorithms**: Implement **L-systems**, **Markov Chains**, or **Wave Function Collapse**.
-- **Integration with AI**: Use **reinforcement learning** to guide procedural growth.
-- **Custom walk parameters**: Allow users to define step size, direction bias, or hybrid walks.
-
----
-
 ## 📜 Conclusion
 The **random walk system** in Ada Research is a **powerful procedural generation tool**. Whether used for **visual art, simulations, or VR interactions**, it provides **unpredictable yet structured movement patterns**.
 
-Would you like this uploaded directly as a `.md` file for easy addition to the **GitHub Wiki**? 🚀
